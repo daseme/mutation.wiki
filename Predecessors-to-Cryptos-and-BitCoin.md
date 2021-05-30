@@ -1,0 +1,3 @@
+Mastering Blockchain presents several financial predecessors to Bitcoing and crypto currencies: DigiCash, E-Gold, HashCash, B-Money, Bit Gold.  However, when I think of predecessors to Bitcoing, I think of BitTorrent, Napster, SecondLife and the fluidity that happened between SecondLife currency - Linden Dollars...  
+
+Read: https://history-computer.com/the-history-of-bittorrent/#:~:text=In%20April%202001%2C%20Cohen%20quit,music%20and%20movie%20files%20online. 
