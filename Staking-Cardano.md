@@ -6,3 +6,8 @@
 * * Deadelus (https://daedaluswallet.io/)
 
 ### Step 3: Transfer Cardano from the exchange you purchased from to the wallet
+
+### Step 4: Delegate your Cardano/ADA to a stake pool
+* Why delegate to a stake pool instead of setting one up yourself?
+* * It requires setting up and maintaining two separate servers
+* * * 1 for block producer node, 1 for relay node
