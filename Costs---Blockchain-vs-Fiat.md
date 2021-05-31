@@ -1,0 +1,14 @@
+Blockchain advocates use the frame "proof of work" for blockchain and "trust" for fiat currency.
+
+## Proof of Work
+* Energy intensive process whereby multiple computers verify that a block is accurate.  
+* This verification process differs across blockchains
+* Memo Atkins has done deep work to quantify the energy cost of this process with regard to Ethereum https://memoakten.medium.com/the-unreasonable-ecological-cost-of-cryptoart-2221d3eb2053
+
+
+## Trust Network
+* Legal/Admin Costs
+* Policing - see George Floyd murdered over a counterfeit $20
+* Carceral system to punish violations of "trust"
+
+One way to think about the differences between the two systems is that one has more or less quantifiable variable costs and the other is so embedded in our system it is difficult to quantify.  The fiat system appears to have very low variable costs, but very high fixed costs. 
