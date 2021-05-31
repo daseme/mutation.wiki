@@ -11,3 +11,5 @@
 * Why delegate to a stake pool instead of setting one up yourself?
 * * It requires setting up and maintaining two separate servers
 * * * 1 for block producer node, 1 for relay node
+
+###  Step 5: Mourn Your Lack of Autonomy If You Are Not a Server Admin
