@@ -13,3 +13,5 @@
 * * * 1 for block producer node, 1 for relay node
 
 ###  Step 5: Mourn Your Lack of Autonomy If You Are Not a Server Admin
+* At this point setting up a Cardano pool is too difficult for the general population
+* This means we are reliant on the choices made by those who can do the technical work
