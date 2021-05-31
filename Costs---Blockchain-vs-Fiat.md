@@ -10,6 +10,8 @@ Blockchain advocates use the frame "proof of work" for blockchain and "trust" fo
 ## Proof of Stake
 * See Cardano
 
+# Fiat/Traditional Currency
+
 ## Trust Network
 * Legal/Admin Costs
 * Policing - see George Floyd murdered over a counterfeit $20
