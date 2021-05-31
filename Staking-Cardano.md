@@ -1,4 +1,6 @@
 ### Step 1: Buy Some Cardano
+* You can do this through an exchange such as Coinbase
+
 ### Step 2: Set up your wallet
 
 * Recommended wallets:
