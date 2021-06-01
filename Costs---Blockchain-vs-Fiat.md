@@ -9,6 +9,7 @@ Blockchain advocates use the frame "proof of work" for blockchain and "trust" fo
 
 ## Proof of Stake
 * See Cardano
+* Grayson notes that Ethereum is moving to Proof of Stake. _**Should research**_
 
 # Fiat/Traditional Currency
 
