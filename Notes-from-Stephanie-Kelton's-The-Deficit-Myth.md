@@ -35,7 +35,7 @@ As COVID-19 spread across the globe, Stephanie Kelton wrote:
 "The federal deficit, which was expected to top $1 trillion before the virus became a threat, will likely skyrocket beyond $3 trillion in the months ahead.  If history is any lesson, anxiety over rising budget deficits will lead to pressure to reduce fiscal support in order to wrestle deficits lower.  That would be an unmitigated disaster.  Right now, and in the months ahead, the most fiscally responsible way to manage the crisis is with higher deficit spending."
 pg. 13
 
-## Chapter 2 "Don't Think of a Household"
+## Chapter 1 Don't Think of a Household
 In the book Soft Currency Economics, Warren Mosler "reasons that the government doesn't go around looking for someone else to pick up the TAB [tax and borrowing], it just spends its currency into existence." - pg.23
 
 *The Federal Government "spends its currency into existence" - in other words, by printing money or making money available, it puts money into circulation and money in circulation leads to a healthy economy.
@@ -44,3 +44,13 @@ Mosler: "The tax isn't there to raise money.  It's there to get people working a
 Kelton: "To get the population to do all the work, the government imposes taxes, fees, fines, or other obligations.  The tax is there to create a demand for the government's currency.  Before anyone can pay the tax, someone has to do the work to earn the currency."
 In discussing Mosler's home currency of giving his children his business cards in reimbursement for doing their chores, Kelton points out:
 "That's when Mosler had his epiphany.  The kids hadn't done any chores because they didn't need his cards.  So, he told the kids he wasn't requiring the to do any work at all.  All he wanted was a payment of thirty of his business cards, each month.  Failure to pay would result in a loss of privileges.  No more TV, use of the swimming pool, or trips to the mall.  It was a stroke of genius.  Mosler had imposed a 'tax' that could only be paid using his own monogrammed paper.  Now the cards were worth something." - pg.25
+
+## Chapter 2 Think of Inflation
+Milton Friedman: "inflation is always and everywhere a monetary phenomenon." What he meant was that too much money is the culprit in any inflationary episode.  If prices weren't stable, it was because the central bank was trying to force the economy to create too many jobs by allowing the money supply to increase rapidly. pg. 48
+
+Keynesian economists believed that expanding the money supply was a perfectly legitimate tool for central banks to use in pursuit of low unemployment. pg. 48
+
+Instead of giving the Federal Reserve discretion to trade lower unemployment for higher inflation, the central bank should be forced to accept the fact that a certain amount of unemployment was necessary to keep inflation stable.  As we will see, MMT contests this framework.
+pg. 49
+
+The central bank is treated as independent in the sense that it gets to pick its own inflation target and decide for itself what maximum employment means.  Like most central banks, the Federal Reserve has chosen a 2 percent inflation target.  pg. 49
