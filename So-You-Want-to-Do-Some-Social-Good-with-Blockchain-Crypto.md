@@ -9,11 +9,34 @@ Blockchain: Tezos (XTZ)
 
 https://www.hicetnunc.xyz/
 Blockchain: Tezos (XTZ)
+recommend Kukai wallet - https://wallet.kukai.app/
 
-In development:
+
+## In development:
 
 https://lovada.art/
 Blockchain: Cardano (ADA)
 
 https://www.nft-dao.org/
 Blockchain: Cardano (ADA)
+
+## WALLETS
+Beacon-compatible Wallets used by hicetnunc.xyz
+Temple Wallet - https://templewallet.com/
+Spire
+Galleon
+Kukai - https://wallet.kukai.app/
+
+Available with Tezos
+https://www.exodus.com/
+https://guarda.com/
+https://atomicwallet.io/
+
+Other wallets
+Binance - not available to NY
+https://www.binance.us/en/home
+
+## NFT Reading:
+https://flash---art.com/2021/02/episode-v-towards-a-new-ecology-of-crypto-art/
+https://memoakten.medium.com/analytics-the-unreasonable-ecological-cost-of-cryptoart-72f9066b90d
+https://coinmarketcap.com/alexandria/article/what-is-a-dao#:~:text=The%20term%20DAO%20stands%20for,without%20the%20need%20for%20intermediaries.
