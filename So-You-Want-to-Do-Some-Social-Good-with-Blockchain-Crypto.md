@@ -11,7 +11,8 @@ https://www.hicetnunc.xyz/
 Blockchain: Tezos (XTZ)
 recommend Kukai wallet - https://wallet.kukai.app/
 
-"For those interested in NFTs, according to some estimates, the energy cost of minting an NFT on Ethereum is 332kWh (presuming full blocks), and the similar cost (presuming full blocks) on Tezos is 200mWh, or a factor of about 1.5 million."
+_For those interested in NFTs, according to some estimates, the energy cost of minting an NFT on Ethereum is 332kWh (presuming full blocks), and the similar cost (presuming full blocks) on Tezos is 200mWh, or a factor of about 1.5 million..._
+_...By contrast, in a Proof of Work system, the price of the energy consumed is the barrier to attackers overwhelming the consensus, so the financial cost of the energy consumed can never go down. If the value of the Bitcoin or Ethereum network rises, the energy consumed must generally also rise, as it is the cost of that energy that protects the value stored in the network. In a Proof of Stake network, like Tezos, there is no such dependence, and thus the energy consumed is negligible by comparison._
 - https://medium.com/tqtezos/proof-of-work-vs-proof-of-stake-the-ecological-footprint-c58029faee44
 
 ## In development:
