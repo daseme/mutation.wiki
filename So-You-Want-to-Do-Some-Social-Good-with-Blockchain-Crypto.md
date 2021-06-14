@@ -2,7 +2,7 @@ Here's what you need to know
 
 Instead of Ethereum, other blockchains are more environmentally sustainable. This can be up to hundreds of times better for the environment in terms of carbon footprint. Some of these chains include Algorand, Tezos, Polkadot, Hedera Hashgraph, and other PoS networks. - from https://github.com/memo/eco-nft
 
-Eco-friendly NFT Platforms & Marketplaces
+## Eco-friendly NFT Platforms & Marketplaces
 
 https://kalamint.io/
 Blockchain: Tezos (XTZ)
@@ -11,6 +11,8 @@ https://www.hicetnunc.xyz/
 Blockchain: Tezos (XTZ)
 recommend Kukai wallet - https://wallet.kukai.app/
 
+"For those interested in NFTs, according to some estimates, the energy cost of minting an NFT on Ethereum is 332kWh (presuming full blocks), and the similar cost (presuming full blocks) on Tezos is 200mWh, or a factor of about 1.5 million."
+- https://medium.com/tqtezos/proof-of-work-vs-proof-of-stake-the-ecological-footprint-c58029faee44
 
 ## In development:
 
