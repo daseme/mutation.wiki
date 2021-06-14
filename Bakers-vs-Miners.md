@@ -1,1 +1,1 @@
-Proof of vs Proof of 
+Proof of Stake vs Proof of Work
