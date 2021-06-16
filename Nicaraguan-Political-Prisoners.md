@@ -1,13 +1,27 @@
+![16 detained by the police of the Ortega-Murillo dictatorship](https://www.confidencial.com.ni/wp-content/uploads/2021/06/presos-politicos-2.jpg.webp)
+[https://www.confidencial.com.ni/nacion/quienes-son-los-detenidos-por-el-regimen-orteguista-en-nicaragua/?fbclid=IwAR3y9qpPeNkbPa6zSkXOP6T6x1lo7pVdBtdHL3lZIiNdrXxS4CCj_m60ya4](Los detenidos politicos en Nicaragua)
+
+14 June, 2021 - Tamara Davila was taken
+
+Maria Laura - Consejo Politico de la Unidad
+
+## Groups Fighting Against the Ortega-Murillo Regime
+
+Unidad Nacional Azul y Blanco
+https://www.facebook.com/UnidadNic https://unidadnacionalni.org/
+
+Unidad Juvenil y Estudiantil
+https://www.facebook.com/UnidadJuvenilNi
+
+Coalición Nacional
+https://www.facebook.com/Coalicionnacionalnicaragua
+
+
 @MedardoMairena
 Medardo Mairena Sequeira
 @BrendaG08315363
-presos políticos
 
 brendagv@hotmail.com
-
-Hola Brenda, yo soy artista plastico de padres Nicaraguenses, y creci entre San Francisco, California y Masaya.  Estoy en un proyecto acerca los presos politicos actuales y si hay algo que pueda hacer para ayudar desde los estados unidos.
-
-Quines son los presos políticos actuales y hay algún modo para ayudarles desde los Estados Unidos?
 
 Medardo Mairena Sequeira
 
