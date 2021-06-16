@@ -1,5 +1,5 @@
 ![16 detained by the police of the Ortega-Murillo dictatorship](https://www.confidencial.com.ni/wp-content/uploads/2021/06/presos-politicos-2.jpg.webp)
-`<a href="https://www.confidencial.com.ni/nacion/quienes-son-los-detenidos-por-el-regimen-orteguista-en-nicaragua/?fbclid=IwAR3y9qpPeNkbPa6zSkXOP6T6x1lo7pVdBtdHL3lZIiNdrXxS4CCj_m60ya4" target="_blank">`Quiénes son los 16 detenidos en la arremetida del régimen en contra de la oposición`</a>`
+https://www.confidencial.com.ni/nacion/quienes-son-los-detenidos-por-el-regimen-orteguista-en-nicaragua/?fbclid=IwAR3y9qpPeNkbPa6zSkXOP6T6x1lo7pVdBtdHL3lZIiNdrXxS4CCj_m60ya4
 
 14 June, 2021 - Tamara Davila was taken
 
