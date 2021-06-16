@@ -32,7 +32,7 @@ https://www.facebook.com/UnidadJuvenilNi
 Coalición Nacional
 https://www.facebook.com/Coalicionnacionalnicaragua
 
-
+## Social Contacts and People Fighting the Ortega-Murillo Regime
 @MedardoMairena
 Medardo Mairena Sequeira
 @BrendaG08315363
