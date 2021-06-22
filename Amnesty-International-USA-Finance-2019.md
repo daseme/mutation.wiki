@@ -1,5 +1,6 @@
 ## Compensation of Leaders
 $295,934 0.57% Margaret Huang, Executive Director
+
 $300,151  0.58% Michael O'Reilly, Chief Strategy & Gov. Officer
 
 ## REVENUE
