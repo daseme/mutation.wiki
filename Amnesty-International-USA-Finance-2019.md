@@ -33,6 +33,6 @@ Program: 76.7%
 
 Fundraising: 18.9%
 
-Administrative: 4.5%
+Administrative: 4.5% - $2,281,118 - Could donation via crypto delete this expense?
 
 Source: https://www.charitynavigator.org/index.cfm?bay=search.summary&orgid=3294
