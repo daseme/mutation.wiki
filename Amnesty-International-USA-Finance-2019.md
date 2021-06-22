@@ -32,4 +32,4 @@ Program: 76.7%
 Fundraising: 18.9%
 Administrative: 4.5%
 
-Source: `https://www.charitynavigator.org/index.cfm?bay=search.summary&orgid=3294`
+Source: https://www.charitynavigator.org/index.cfm?bay=search.summary&orgid=3294
