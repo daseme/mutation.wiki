@@ -14,7 +14,7 @@ Total Primary Revenue	$49,584,122
 
   TOTAL REVENUE	$51,690,347
 
-### EXPENSES
+## EXPENSES
 
   Program Expenses $39,229,190
 
@@ -24,9 +24,9 @@ Total Primary Revenue	$49,584,122
 
 TOTAL FUNCTIONAL EXPENSES $51,177,497
 
-Excess for the year $512,850
+**Excess** for the year $512,850
 
-Net Assets $25,142,161
+**Net Assets** $25,142,161
 
 ## Expenses Breakdown
 Program: 76.7%
