@@ -1,6 +1,8 @@
 ![16 detained by the police of the Ortega-Murillo dictatorship](https://www.confidencial.com.ni/wp-content/uploads/2021/06/presos-politicos-2.jpg.webp)
 https://www.confidencial.com.ni/nacion/quienes-son-los-detenidos-por-el-regimen-orteguista-en-nicaragua/?fbclid=IwAR3y9qpPeNkbPa6zSkXOP6T6x1lo7pVdBtdHL3lZIiNdrXxS4CCj_m60ya4
 
+Primary Hashtags: #SOSNicaragua #SeVan
+
 13 June, 2021 - Tamara Davila Rivas was taken,
 Dr. Jose Pallais missing since 9 June, 2021,
 Violeta Mercedes Granera Padilla,
