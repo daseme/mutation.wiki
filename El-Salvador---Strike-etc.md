@@ -1,0 +1,1 @@
+https://www.coindesk.com/strike-usdt-tether-jack-mallers-el-salvador-bitcoin
