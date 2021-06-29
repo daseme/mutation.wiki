@@ -15,6 +15,9 @@ Blockchain advocates use the frame "proof of work" for blockchain and "trust" fo
 
 ## Trust Network
 * Legal/Admin Costs
+
+Article that discusses cost of remittances using fiat vs blockchain
+https://copper.co/insights/south-american-revolution-el-salvador-bitcoin-news-sparks-intense-debate-worldwide
 * Policing - see George Floyd murdered over a counterfeit $20
 * Carceral system to punish violations of "trust"
 
